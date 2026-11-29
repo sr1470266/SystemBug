@@ -15,8 +15,8 @@ export const COMPANY_INFO = {
 
 export const HERO_STATS = [
   { value: 500, suffix: '+', label: 'Issues Resolved' },
-  { value: 10, suffix: '+', label: 'Business Clients' },
-  { value: 5, suffix: '+', label: 'Years Experience' },
+  { value: 100, suffix: '+', label: 'Business Clients' },
+  { value: 7, suffix: '+', label: 'Years Experience' },
   { value: 24, suffix: 'hr', label: 'Response Time' },
 ];
 
